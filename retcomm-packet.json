@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "spice-world-psx",
+  "name": "Spice World",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "spice-world-recomp",
+  "rom_identity": {
+    "crc32": [
+      "ae185840"
+    ],
+    "md5": [
+      "0dd097b550b96e09b2856a54a74241df"
+    ],
+    "sha1": [
+      "b04f27cd3dcf084fbcc9162fef528b0b179b74ce"
+    ],
+    "disc_serials": [
+      "SLUS-00723"
+    ],
+    "sizes": [
+      448048944
+    ],
+    "filenames": [
+      "Spice World (USA).cue",
+      "Spice World (USA).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "disc_fps": [
+      "d1f84254cc35aa723efb80079dddfc46dbd9132ef47482bb0983431cb7a2cf4e"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/spice-world-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "spice-world-*-windows-x64.zip",
+      "linux-x64": "spice-world-*-linux-x64.zip",
+      "macos-arm64": "spice-world-*-macos-arm64.zip",
+      "macos-x64": "spice-world-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "spice_world.exe",
+    "linux": "spice_world",
+    "macos": "spice_world"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/spice-world-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

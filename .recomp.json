@@ -1,0 +1,13 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Spice World",
+  "system": "PS1",
+  "type": "recomp",
+  "toolchain": "psxrecomp",
+  "status": "exploring",
+  "project": "spice-world-recomp",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-00723"
+  }
+}
